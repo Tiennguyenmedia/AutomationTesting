@@ -1,0 +1,43 @@
+
+[
+  {
+    "testId": "TC01",
+    "description": "Đăng nhập với tài khoản hợp lệ",
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expectedUrl": "/secure",
+    "expectedMessage": "You logged into a secure area!"
+  },
+  {
+    "testId": "TC02",
+    "description": "Đăng nhập sai Password",
+    "username": "tomsmith",
+    "password": "WrongPass!",
+    "expectedUrl": "/login",
+    "expectedMessage": "Your password is invalid!"
+  },
+  {
+    "testId": "TC03",
+    "description": "Đăng nhập sai Username",
+    "username": "wronguser",
+    "password": "SuperSecretPassword!",
+    "expectedUrl": "/login",
+    "expectedMessage": "Your username is invalid!"
+  },
+  {
+    "testId": "TC04",
+    "description": "Bỏ trống Username và Password",
+    "username": "",
+    "password": "",
+    "expectedUrl": "/login",
+    "expectedMessage": "Your username is invalid!"
+  },
+  {
+    "testId": "TC05",
+    "description": "Username đúng nhưng Password trống",
+    "username": "tomsmith",
+    "password": "",
+    "expectedUrl": "/login",
+    "expectedMessage": "Your password is invalid!"
+  }
+]
